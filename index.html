@@ -444,8 +444,8 @@ footer{padding-bottom:110px}
 <script>
 {
 // Pegá acá el link de pago de Whop (main) y el del plan gratis (free)
-const LINKS = { main: 'https://whop.com/tengu-biomechanics/the-30-day-fighter-challenge/', free: 'Tengu_Start_Plan.pdf' };
-document.querySelectorAll('[data-buy]').forEach(a => { const u = LINKS[a.dataset.buy]; if (u) a.href = u; if (a.dataset.buy === 'free') a.setAttribute('download', 'Tengu_Start_Plan.pdf'); });
+const LINKS = { main: 'https://whop.com/tengu-biomechanics/the-30-day-fighter-challenge/', free: 'https://whop.com/tengu-biomechanics/tengu-starter-plan/' };
+document.querySelectorAll('[data-buy]').forEach(a => { const u = LINKS[a.dataset.buy]; if (u) a.href = u; });
 
 const $ = id => document.getElementById(id);
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
